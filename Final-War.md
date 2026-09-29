@@ -1,0 +1,1 @@
+The wiki of my Palladium addon, Final War, which adds various Quirks and more from My Hero Academia / Boku No Hero Academia's final arc.
